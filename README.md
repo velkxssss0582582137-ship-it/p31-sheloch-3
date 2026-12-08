@@ -191,41 +191,41 @@ HEX — заглавными, с решёткой: `#3A7BFF`. В третьем 
 
 | Стиль | HEX | Цвет «Aa» | Контраст «Aa» |
 |---|---|---|---|
-| `Primary/100` | | | |
-| `Primary/300` | | | |
-| `Primary/500` | | | |
-| `Primary/700` | | | |
-| `Primary/900` | | | |
-| `Neutral/0` | | | |
-| `Neutral/50` | | | |
-| `Neutral/100` | | | |
-| `Neutral/300` | | | |
-| `Neutral/500` | | | |
-| `Neutral/700` | | | |
-| `Neutral/900` | | | |
-| `Semantic/Success` | | | |
-| `Semantic/Success BG` | | | |
-| `Semantic/Warning` | | | |
-| `Semantic/Warning BG` | | | |
-| `Semantic/Error` | | | |
-| `Semantic/Error BG` | | | |
-| `Semantic/Info` | | | |
-| `Semantic/Info BG` | | | |
+| `Primary/100` | `#FDECE8` | `Neutral/900` | 14.56 |
+| `Primary/300` | `#F49D8A` | `Neutral/900` | 7.97 |
+| `Primary/500` | `#C83E21` | белый | 5.03 |
+| `Primary/700` | `#8F2914` | белый | 8.41 |
+| `Primary/900` | `#51160A` | белый | 14.29 |
+| `Neutral/0` | `#FFFFFF` | `Neutral/900` | 16.68 |
+| `Neutral/50` | `#F7F7F8` | `Neutral/900` | 15.58 |
+| `Neutral/100` | `#E8E9EB` | `Neutral/900` | 13.73 |
+| `Neutral/300` | `#BFC2C7` | `Neutral/900` | 9.33 |
+| `Neutral/500` | `#6A6D74` | белый | 5.18 |
+| `Neutral/700` | `#3E4045` | белый | 10.37 |
+| `Neutral/900` | `#1D1E20` | белый | 16.68 |
+| `Semantic/Success` | `#176B3A` | белый | 6.56 |
+| `Semantic/Success BG` | `#E8F7EE` | `Neutral/900` | 15.06 |
+| `Semantic/Warning` | `#8A4B08` | белый | 6.79 |
+| `Semantic/Warning BG` | `#FEF4E6` | `Neutral/900` | 15.32 |
+| `Semantic/Error` | `#B42318` | белый | 6.57 |
+| `Semantic/Error BG` | `#FEECEB` | `Neutral/900` | 14.62 |
+| `Semantic/Info` | `#1557B0` | белый | 6.94 |
+| `Semantic/Info BG` | `#E8F1FD` | `Neutral/900` | 14.64 |
 
 ## Наш контраст
 
 | № | Текст | Фон | Контраст | AA (да / нет) |
 |---|---|---|---|---|
-| 1 | `Neutral/900` | `Neutral/0` | | |
-| 2 | `Neutral/500` | `Neutral/0` | | |
-| 3 | `Neutral/0` | `Primary/500` | | |
-| 4 | `Primary/700` | `Primary/100` | | |
-| 5 | `Semantic/Success` | `Semantic/Success BG` | | |
-| 6 | `Semantic/Warning` | `Semantic/Warning BG` | | |
-| 7 | `Semantic/Error` | `Semantic/Error BG` | | |
-| 8 | `Semantic/Info` | `Semantic/Info BG` | | |
-| 9 | | | | нет |
-| 10 | | | | нет |
+| 1 | `Neutral/900` | `Neutral/0` | 16.68 | да |
+| 2 | `Neutral/500` | `Neutral/0` | 5.18 | да |
+| 3 | `Neutral/0` | `Primary/500` | 5.03 | да |
+| 4 | `Primary/700` | `Primary/100` | 7.35 | да |
+| 5 | `Semantic/Success` | `Semantic/Success BG` | 5.92 | да |
+| 6 | `Semantic/Warning` | `Semantic/Warning BG` | 6.24 | да |
+| 7 | `Semantic/Error` | `Semantic/Error BG` | 5.76 | да |
+| 8 | `Semantic/Info` | `Semantic/Info BG` | 6.09 | да |
+| 9 | `Neutral/300` | `Neutral/0` | 1.78 | нет |
+| 10 | `Neutral/0` | `Primary/300` | 2.09 | нет |
 
 ## Как сдать работу через GitHub
 
